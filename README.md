@@ -34,6 +34,13 @@ My website is where I think out loud: tech watch, paper reviews, and projects I 
   </picture>
 </a>
 
+<a href="https://github.com/gwils28?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analysis-dark.svg">
+    <img src="assets/analysis-light.svg" width="100%" alt="My daily contribution series analysed as data: weekly totals with a 4-week moving average, day-of-week means with bootstrap 95% confidence intervals, autocorrelation function with white-noise band, and the distribution of daily counts on log2 bins. Refreshed daily.">
+  </picture>
+</a>
+
 <p align="center">
   <sub><i>"All models are wrong, but some are useful."</i> · George E. P. Box</sub><br>
   <sub>🎩 I have a statistics joke, but I'm afraid it will only appeal to a small sample.</sub>
