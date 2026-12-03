@@ -15,12 +15,12 @@ I'm a data scientist with a strong taste for statistics, specialised in **time s
 
 My website is where I think out loud: tech watch, paper reviews, and projects I build to understand things by doing them.
 
-<p>
-  <a href="https://gwils28.github.io/en/posts/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-posts-dark.svg"><img src="assets/card-posts-light.svg" width="49%" alt="Posts: tech watch, paper reviews and working methods"></picture></a>
-  <a href="https://gwils28.github.io/en/projects/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-projects-dark.svg"><img src="assets/card-projects-light.svg" width="49%" alt="Projects: from-scratch reimplementations, benchmarks, products"></picture></a>
-  <a href="https://gwils28.github.io/en/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-dark.svg"><img src="assets/card-resume-light.svg" width="49%" alt="Resume"></picture></a>
-  <a href="https://gwils28.github.io/en/jazz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jazz-dark.svg"><img src="assets/card-jazz-light.svg" width="49%" alt="Jazz"></picture></a>
-</p>
+<a href="https://gwils28.github.io/en/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.webp">
+    <img src="assets/site-light.webp" width="100%" alt="Screenshot of the homepage of gwils28.github.io: profile, latest posts and projects">
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
