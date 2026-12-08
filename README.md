@@ -15,11 +15,6 @@ I'm a data scientist with a strong taste for statistics, specialised in **time s
 
 My website is where I think out loud: tech watch, paper reviews, and projects I build to understand things by doing them.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Toolbox: Python, R, SQL, time series, causal inference, survival analysis, PyTorch, LangGraph, RAG, GCP, Vertex AI, BigQuery, Airflow, dbt, MLflow, Docker, Terraform">
-</picture>
-
 <a href="https://github.com/gwils28?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
